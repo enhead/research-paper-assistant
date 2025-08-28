@@ -4,11 +4,14 @@ LightRAG 初始化器
 """
 
 import logging
+import os
+
 from lightrag import LightRAG
 
 from src.initializer.lightrag.model_initializer import ModelInitializer
 
 logger = logging.getLogger(__name__)
+
 
 
 class LightRAGInitializer:
