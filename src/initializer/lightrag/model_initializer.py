@@ -120,7 +120,7 @@ class ModelInitializer:
                     system_prompt=system_prompt,
                     history_messages=history_messages,
                     api_key="",
-                    base_url=f"{self.config.llm_host}",
+                    base_url=f"{self.config.llm_binding_host}",
                     **kwargs
                 )
 
