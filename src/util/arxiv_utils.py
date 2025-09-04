@@ -15,7 +15,7 @@ from pathlib import Path
 
 from src.config.config import config
 
-
+# TODO 现在的更新只是粗暴的检查是否存在，如果真相做到增强更新，可以用元数据中的更新时间判断
 class ArxivUtils:
     """增强的 arXiv API 工具类"""
     

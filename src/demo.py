@@ -96,3 +96,28 @@ async def main():
 
 if __name__ == "__main__":
     asyncio.run(main())
+
+"""
+2025-8-29:
+Query result: This paper discusses research on building an intelligent question and answer (Q&A) system that integrates knowledge graphs with large language models, focusing on vertical domain applications such as traditional Chinese medicine.
+
+**Knowledge Points:**
+1. **Focus Area:** The article is centered around developing a hybrid Q&A system using knowledge graph and large language model technologies, particularly for vertical domains including traditional Chinese medicine.
+2. **Methods:**
+   - **Data Collection & Preprocessing:** Collecting domain-specific data and preprocessing it to include training hints, microclues, and other relevant information.
+   - **Model Training:** Fine-tuning large language models through knowledge-driven data ingestion to enhance their performance in answering medical-related questions.
+   - **Evaluation:** Evaluation of the hybrid Q&A system's effectiveness through an objective assessment with comparisons to existing models.
+
+**Visual Insights:**
+- Images provide visual representations of workflow steps (e.g., training data generation, preprocessing, and model incorporation).
+- Tables show comparative analysis results from different models, indicating the benefits of integrating knowledge graphs with large language models in specific vertical domains like traditional Chinese medicine.
+- Flowcharts and diagrams help clarify the methodological approach to system construction, emphasizing both data-driven techniques and deep learning algorithms.
+
+**Citations and References:**
+1. **[KG] 机器学习与自然语言处理**
+2. **[KG] 知识图谱和大规模知识处理**
+3. **[DC] 大语言模型融合知识图谱的问答系统研究_张鹤译 layout.pdf**
+4. **[DC]大语言模型融合知识图谱的问答系统研究_张鹤译_span.pdf**
+5. **[KG] 计算机技术研究领域**
+
+"""
